@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    driver-class-name: oracle.jdbc.OracleDriver
+    url: jdbc:oracle:thin:@project-db-campus.smhrd.com:1524/XE
+    username: campus_24K_LG3_DX9_p3_3
+    password: smhrd3
+
+  jpa:
+    hibernate:
+      ddl-auto: none     # ORACLE에서는 보통 none 권장, 필요하면 update로 변경 가능
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.OracleDialect
+
+server:
+  port: 8081
+
+logging:
+  level:
+    com.lg.coliving: DEBUG
